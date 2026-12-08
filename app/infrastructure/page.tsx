@@ -1,5 +1,13 @@
 import Image from "next/image";
-import { Book, Cpu, FlaskConical, Palette, Layers } from "lucide-react";
+import {
+  Book,
+  Cpu,
+  Layers,
+  Presentation,
+  Trophy,
+  UtensilsCrossed,
+  Image as ImageIcon,
+} from "lucide-react";
 
 export default function Infrastructure() {
   const facilities = [
@@ -16,39 +24,51 @@ export default function Infrastructure() {
       ],
     },
     {
-      title: "Science & Mathematics Laboratory",
-      desc: "Equipped with essential apparatus, glassware, chemicals, and laboratory models to perform physical and biological science experiments.",
-      image: "/science_lab.png",
-      icon: <FlaskConical size={20} className="text-secondary" />,
-      features: [
-        "Compound and student microscopes",
-        "Physical science models and charts",
-        "Biological specimens and slide preparations",
-        "Mathematics teaching aids and geometric models",
-      ],
-    },
-    {
-      title: "Art & Craft Resource Center",
-      desc: "A creative workshop space where teacher trainees learn to make teaching aids, puppets, charts, and engage in creative expressions.",
-      image: "/art_craft.png",
-      icon: <Palette size={20} className="text-secondary" />,
-      features: [
-        "Drawing tables and painting supplies",
-        "Puppet-making materials for educational plays",
-        "Clay modeling equipment",
-        "Annual art and craft exhibition setup",
-      ],
-    },
-    {
-      title: "ICT Resource Center (Computer Lab)",
-      desc: "A fully air-conditioned computer center designed to train B.Ed. candidates in computer-aided instruction and online learning systems.",
-      image: "/campus_hero.png", // reusing campus hero for general layout
+      title: "Computer Lab",
+      desc: "A dedicated ICT and computer resource center equipping future educators with digital literacy, multimedia lesson planning, and modern educational technology skills.",
+      image: "",
       icon: <Cpu size={20} className="text-secondary" />,
       features: [
-        "25+ internet-connected modern desktop systems",
-        "Audio-visual equipment and smart projectors",
-        "Teacher training software tools",
-        "High-speed campus-wide Wi-Fi network",
+        "High-speed internet and networked workstations",
+        "Educational software and digital teaching tools",
+        "Projector-enabled ICT training environment",
+        "Support for academic research and presentations",
+      ],
+    },
+    {
+      title: "Auditorium",
+      desc: "A spacious, well-equipped auditorium designed for academic seminars, guest lectures, workshops, micro-teaching orientations, and cultural celebrations.",
+      image: "",
+      icon: <Presentation size={20} className="text-secondary" />,
+      features: [
+        "Seating for seminars, conferences, and events",
+        "Audio-visual projection and sound system",
+        "Stage setup for cultural and co-curricular programs",
+        "Well-ventilated and acoustically planned hall",
+      ],
+    },
+    {
+      title: "Indoor & Outdoor Stadium",
+      desc: "Comprehensive indoor and outdoor sports facilities that promote physical fitness, teamwork, and holistic development alongside academic training.",
+      image: "",
+      icon: <Trophy size={20} className="text-secondary" />,
+      features: [
+        "Outdoor playground for track and field events",
+        "Courts for team games and athletic practice",
+        "Indoor games area for table tennis, chess, and carrom",
+        "Support for annual sports meets and tournaments",
+      ],
+    },
+    {
+      title: "Campus Canteen",
+      desc: "A clean, hygienic, and welcoming cafeteria serving fresh snacks, meals, and beverages for students, faculty, and visiting guests throughout the college day.",
+      image: "",
+      icon: <UtensilsCrossed size={20} className="text-secondary" />,
+      features: [
+        "Hygienic kitchen and food preparation standards",
+        "Nutritious snacks, meals, and hot/cold beverages",
+        "Comfortable seating area for students and staff",
+        "Affordable pricing and clean drinking water",
       ],
     },
   ];
@@ -116,14 +136,21 @@ export default function Infrastructure() {
               className={`lg:col-span-5 bg-white dark:bg-primary-light border border-slate-100 dark:border-slate-800 p-3 rounded-3xl shadow-sm ${idx % 2 === 1 ? "lg:order-2" : "lg:order-1"
                 }`}
             >
-              <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden">
-                <Image
-                  src={fac.image}
-                  alt={fac.title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
-                />
+              <div className="relative h-64 sm:h-72 w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800">
+                {fac.image ? (
+                  <Image
+                    src={fac.image}
+                    alt={fac.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                ) : (
+                  <div className="w-full h-full flex flex-col items-center justify-center gap-2 text-slate-400 dark:text-slate-500">
+                    <ImageIcon size={36} />
+                    <span className="text-xs font-medium">Infrastructure</span>
+                  </div>
+                )}
               </div>
             </div>
 

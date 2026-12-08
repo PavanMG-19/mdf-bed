@@ -64,7 +64,7 @@ export default function Academics() {
           <span className="text-secondary font-bold text-xs uppercase tracking-widest font-sans">Academic Programs</span>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight font-sans">B.Ed. Curriculum & Admissions</h1>
           <p className="text-sm sm:text-base text-slate-300 max-w-xl">
-            Detailed information about course structure, eligibility, fees, and admission procedures for MDF College.
+            Detailed information about course structure, eligibility, and admission procedures for MDF College.
           </p>
         </div>
       </section>
@@ -120,37 +120,6 @@ export default function Academics() {
                   MDF College has an approved annual intake capacity of <strong>100 students</strong> (2 units of 50 students each) as authorized by the NCTE.
                 </p>
               </div>
-            </div>
-          </div>
-
-          {/* Fees Structure table */}
-          <div className="flex flex-col gap-4">
-            <h3 className="text-xl font-bold text-primary dark:text-white">Fees Structure (Tentative)</h3>
-            <div className="overflow-x-auto border border-slate-100 dark:border-slate-850 rounded-2xl shadow-sm">
-              <table className="w-full text-left border-collapse text-xs sm:text-sm">
-                <thead>
-                  <tr className="bg-slate-50 dark:bg-primary-dark text-primary dark:text-slate-200 border-b border-slate-100 dark:border-slate-800">
-                    <th className="px-6 py-4 font-bold">Category</th>
-                    <th className="px-6 py-4 font-bold">First Year Fee</th>
-                    <th className="px-6 py-4 font-bold">Second Year Fee</th>
-                    <th className="px-6 py-4 font-bold">Details</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100 dark:divide-slate-800 text-neutral-dark dark:text-slate-300">
-                  <tr>
-                    <td className="px-6 py-4 font-semibold text-primary dark:text-white">Government Quota Seats</td>
-                    <td className="px-6 py-4">₹ 15,000 / year</td>
-                    <td className="px-6 py-4">₹ 15,000 / year</td>
-                    <td className="px-6 py-4">Fees as fixed by the Govt. of Karnataka</td>
-                  </tr>
-                  <tr>
-                    <td className="px-6 py-4 font-semibold text-primary dark:text-white">Management Quota Seats</td>
-                    <td className="px-6 py-4">₹ 45,000 / year</td>
-                    <td className="px-6 py-4">₹ 45,000 / year</td>
-                    <td className="px-6 py-4">Inclusive of library & seminar fees</td>
-                  </tr>
-                </tbody>
-              </table>
             </div>
           </div>
 
