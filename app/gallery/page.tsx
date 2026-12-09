@@ -116,6 +116,77 @@ export default function Gallery() {
   const galleryItems = [
     {
       src: [
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799751/IMG_20261002_085246_n7whcz.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799755/IMG_20261002_085337_mmgdor.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799749/IMG_20261002_090228_ngtjs6.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799749/IMG_20261002_090921_fedfxr.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799756/IMG_20261002_090030_gtmbbz.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799761/IMG_20261002_085722_e2t12l.jpg"
+      ],
+      title: "Gandhi Jayanti 2026",
+      category: "events",
+      iconName: "drama",
+      desc: "Remembering the Father of the Nation. Our campus came together to celebrate the legacy of Mahatma Gandhi with reverence and reflection. The event featured a tribute ceremony, an inspiring talk on Gandhian values, and a pledge to uphold the principles of truth, non-violence, and service that continue to guide us. It was a meaningful reminder of the values that form the bedrock of our institution and our commitment to fostering responsible citizens."
+    },
+    {
+      src: [
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800186/IMG_20260905_124433_yhhebp.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800189/IMG_20260905_124337_ksxkti.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800196/IMG_20260905_130838_ctayc5.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800191/IMG_20260905_124112_kdpuuk.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800188/IMG_20260905_125616_dj12da.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800187/IMG_20260905_104050_v4paki.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800190/IMG_20260905_125544_yb8jmm.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800187/IMG_20260905_125552_gz0ivx.jpg"
+      ],
+      title: "Teachers Day 2026",
+      category: "events",
+      iconName: "drama",
+      desc: "Celebrating the heart of education! Our campus buzzed with joy and respect as we commemorated Teachers' Day. The day was a beautiful blend of tradition and talent, featuring heartfelt tributes from our B.Ed. students, cultural performances, and inspiring messages about the profound impact educators have on shaping the future. It was a wonderful moment to honor the mentors who guide, inspire, and empower us every day."
+    },
+    {
+      src: [
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801125/IMG_20260904_150536_a6e75t.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801125/IMG_20260904_160322_qpa8zt.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801124/IMG_20260904_160301_tamntl.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801126/IMG_20260904_150204_pvhhex.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801126/IMG_20260904_150613_gy6lrc.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796801127/IMG_20260904_145823_uxvsdu.jpg"
+
+      ],
+      title: "Special Program by Shree Pedre",
+      category: "events",
+      iconName: "drama",
+      desc: "jeevana koushala tarabethi shibhira - life skills training camp conducted by Shree Pedre"
+    },
+    {
+      src: [
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800543/IMG_20260929_103523_yqz2na.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800540/IMG_20260929_134521_p3znxs.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800540/IMG_20260929_103607_j1jzhy.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800542/IMG_20260929_103122_melyiq.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796800547/IMG_20260929_133010_jdubqj.jpg"
+      ],
+      title: "Koushalya Karyagara",
+      category: "events",
+      iconName: "drama",
+      desc: "Koushalya Karyagara is an initiative by the Government of Karnataka to equip students with essential life skills and values. Our B.Ed. students actively participated in this program, which focused on developing communication, problem-solving, and leadership abilities. It was a valuable opportunity for our future educators to learn how to nurture these skills in their own classrooms and contribute to the holistic development of their students."
+    },
+    {
+      src: [
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799196/20261008_145920_iscgji.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799183/20261006_143028_uewahe.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799205/20261006_113700_h0mubg.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799204/20261007_113316_da6phn.jpg",
+        "https://res.cloudinary.com/djmhlbhee/image/upload/v1796799184/20261007_150253_v6ivgm.jpg"
+      ],
+      title: "CTC Avinahalli",
+      category: "events",
+      iconName: "drama",
+      desc: "pouratva tarabethi shibhira - citizen training camp"
+    },
+    {
+      src: [
         "https://res.cloudinary.com/djmhlbhee/image/upload/v1781278761/E1-1_lppua9.jpg",
         "https://res.cloudinary.com/djmhlbhee/image/upload/v1781278761/E1-2_gkjeae.jpg"
       ],
